@@ -14,6 +14,8 @@
 
 <p align="center">A free, open-source story-mode menu for <b>GTA VI</b>, built on <b>ViceHook</b>.</p>
 
+<p align="center"><a href="https://github.com/Yannam-Builds/Kerosene/releases"><img src="https://img.shields.io/badge/fork%20release%20downloads-0-lightgrey" alt="Fork release downloads"></a></p>
+
 <p align="center">
   <b><a href="https://kerosene.gg/download/">Download</a></b> · <a href="https://kerosene.gg">kerosene.gg</a> · <a href="https://kerosene.gg/docs/">Docs</a> · <b>Source:</b> <a href="https://github.com/ACDevkit/Kerosene">GitHub</a> (mirror: <a href="https://git.kerosene.gg/ACDevKit/Kerosene">git.kerosene.gg</a>)
 </p>
